@@ -10,8 +10,8 @@
 
 - **Languages:** C#, Python, C++m, HTML
 - **Focus Areas:** Discord bots, API integration, automation, web applications, data processing
-- **Important:** I do not support cheats, hacking, or anything illegal.
-- **Work Style:** Reliable, secure, and user-friendly solutions
+- **Important:** i dont help with cheats.
+- **Work Style:** Reliable, secure, and user friendly solutions
 - **Open to new projects:** Consultation or demos available on request
 
 ---
