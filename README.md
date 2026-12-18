@@ -57,14 +57,14 @@ A Roblox dungeon looter with class abilities, boss fights and rare weapons. I'm 
 I want you to recognize a rare drop before you open your inventory. The weapon model and rarity color should tell you what landed. After a few seconds, the loot should come to you so the group can keep moving.
 
 <details>
-<summary><b>🎯 Orbitfall　 /　 FPS mechanics</b></summary>
+<summary><b><img src="./aim.svg" width="18" height="18" align="absmiddle" alt=""> Orbitfall　 /　 FPS mechanics</b></summary>
 
 I'm experimenting with movement, loadouts, weapon animations and killcams. One of the trickiest problems is getting the bullet trail, hit detection and replay to agree on where a shot landed. A tiny mismatch is obvious when you're watching it back in slow motion.
 
 </details>
 
 <details>
-<summary><b>🥽 Unity　 /　 VR movement on Quest 3</b></summary>
+<summary><b><img src="./vr.svg" width="18" height="18" align="absmiddle" alt=""> Unity　 /　 VR movement on Quest 3</b></summary>
 
 I'm prototyping a character that moves by pushing against the environment with its hands. My favorite test level is just a platform. With nothing else going on, it's easy to feel whether a hand slips, a push launches you too far or a landing kills your momentum.
 
@@ -86,7 +86,7 @@ I'm prototyping a character that moves by pushing against the environment with i
 | **IDA Pro** | Reverse engineering, tracing control flow and understanding compiled code |
 
 <details>
-<summary><b>🟣 A few details I get picky about</b></summary>
+<summary><b><img src="./tune.svg" width="18" height="18" align="absmiddle" alt=""> A few details I get picky about</b></summary>
 
 - **Desktop apps** — If I change a hotkey or a preset, I want to see the result immediately.
 - **Web design** — My go-to palette is near-black <code>#09090D</code> with violet <code>#9400D3</code> and electric purple <code>#AE03FF</code>. Yes, even my code explorer has themes.
@@ -103,4 +103,4 @@ I'm open to collaborations, consultations and project demos. If you have an idea
 
 > I don't take requests or provide support for game cheats.
 
-<p align="center"><sub>◆　 ONI　 /　 @iamtherealcat　 ◆</sub></p>
+<p align="center"><sub>ONI　 /　 @iamtherealcat</sub></p>
