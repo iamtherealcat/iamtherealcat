@@ -85,16 +85,6 @@ I'm prototyping a character that moves by pushing against the environment with i
 | **Luau / Roblox Studio** | Combat, inventories, loot systems and player interfaces |
 | **IDA Pro** | Reverse engineering, tracing control flow and understanding compiled code |
 
-<details>
-<summary><b><img src="./tune.svg" width="18" height="18" align="absmiddle" alt=""> A few details I get picky about</b></summary>
-
-- **Desktop apps** — If I change a hotkey or a preset, I want to see the result immediately.
-- **Web design** — My go-to palette is near-black <code>#09090D</code> with violet <code>#9400D3</code> and electric purple <code>#AE03FF</code>. Yes, even my code explorer has themes.
-- **Automation** — If a Discord bot calls an API and something fails, the person who ran the command should know what to do next.
-- **Games** — I'll happily spend an evening tweaking a weapon inspect animation that most players will see for two seconds.
-
-</details>
-
 ## 04　/　Let's build something
 
 I'm open to collaborations, consultations and project demos. If you have an idea, send me what you're building, the platform you're targeting and the part you'd like help with. A rough sketch or a short clip works too.
