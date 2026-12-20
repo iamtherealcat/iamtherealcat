@@ -9,7 +9,7 @@
   <a href="mailto:iamtherealcat@web.de"><img alt="Email Oni" src="https://img.shields.io/badge/Email-271B24?style=for-the-badge&amp;logo=gmail&amp;logoColor=FF80BF"></a>
 </p>
 
-<h1><a href="https://discord.com/users/1283155495129055252"><img src="./oni.gif" width="38" height="38" align="absmiddle" alt="Oni's Discord avatar"></a> Hey, I'm Oni. You might know me as Cat.</h1>
+<h1><a href="https://discord.com/users/1283155495129055252"><img src="./oni.gif" width="38" height="38" align="absmiddle" alt="Oni's Discord avatar"></a> Hey, I'm Oni. You might know me as !Cat.</h1>
 
 I'm a developer from Germany. I write Windows software, build web apps and spend a lot of time figuring out why a game mechanic that looks right still *feels* wrong.
 
